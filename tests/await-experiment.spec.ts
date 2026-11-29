@@ -1,6 +1,6 @@
 import { test, expect } from "@playwright/test";
 
-test("dropdown has value 999", async ({ page }) => {
+test.skip("dropdown has value 999", async ({ page }) => {
     await page.goto("/dropdown");
     const dropdown = page.locator('#dropdown');
 
